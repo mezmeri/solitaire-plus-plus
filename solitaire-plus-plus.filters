@@ -15,7 +15,7 @@
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="Solitaire++.cpp">
+    <ClCompile Include="solitaire-plus-plus.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
     <ClCompile Include="card.cpp">
@@ -37,7 +37,7 @@
     </ClInclude>
   </ItemGroup>
   <ItemGroup>
-    <ResourceCompile Include="Solitaire++.rc">
+    <ResourceCompile Include="solitaire-plus-plus.rc">
       <Filter>Resource Files</Filter>
     </ResourceCompile>
   </ItemGroup>

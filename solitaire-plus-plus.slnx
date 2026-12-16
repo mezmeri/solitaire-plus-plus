@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Solitaire++.vcxproj" />
+  <Project Path="solitaire-plus-plus.vcxproj" Id="d6028c92-0675-495d-96af-020a95e27fae" />
 </Solution>

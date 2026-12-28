@@ -12,7 +12,8 @@ namespace card_builder {
 			Card currentCard;
 
 			for (int rank = card_types::ONE; rank < card_types::KING; rank++) {
-				currentCard.rank_ = card_types::Rank[rank]; // TODO: Find a way to assign the enum directly to the card.
+				card_types::Rank currentRank = (card_types::Rank)rank;
+				currentCard.rank_ = currentRank;
 			}
 		}
 

@@ -1,9 +1,10 @@
 #include <string>;
+#include "CardTypes.h"
 
 struct Card {
 	public:
-	std::string suit;
-	std::string rank;
+	card_types::Suit suit;
+	card_types::Rank rank;
 	int value;
 	bool isVisible;
 };

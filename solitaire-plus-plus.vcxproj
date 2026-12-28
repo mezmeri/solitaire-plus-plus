@@ -140,6 +140,7 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="Core\Operations\CardBuilder.cpp" />
     <ClCompile Include="Core\Board.cpp" />
     <ClCompile Include="Core\Card.cpp" />
     <ClCompile Include="Core\Deck.cpp" />
@@ -148,6 +149,8 @@
     <ClCompile Include="Core\TableauColumn.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="Core\CardTypes.h" />
+    <ClInclude Include="Core\Operations\CardBuilder.h" />
     <ClInclude Include="Core\Board.h" />
     <ClInclude Include="Core\Card.h" />
     <ClInclude Include="Core\Deck.h" />

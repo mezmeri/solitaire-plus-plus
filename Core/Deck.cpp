@@ -3,6 +3,9 @@
 #include <vector>;
 #include <cstdlib>;
 
+/// <summary>
+/// The building block and container for all the cards in the game. From here the cards will be the dealt to the table and to the stock pile.
+/// </summary>
 class Deck {
 private:
 	std::stack<Card> cards;
@@ -26,10 +29,10 @@ public:
 		return tmpDeck.top();
 	}
 
-	// A scrappy ahh fisher-yates shuffle implementation.
+	// Shuffling cards begins here..
 	std::stack<Card> shuffleDeck(Deck& deck) {
 		int deckSize = deck.cards.size() - 1;
-		// First we need to convert the stack to a vector.
+		// Converting the stack to a vector to allow index access.
 		std::vector<Card> deckToBeShuffled;
 		for (int i = 0; i < deckSize; i++) {
 			Card currentCard = deck.cards.top();
@@ -51,7 +54,7 @@ public:
 			range = range - 1;
 		}
 
-		// Converting it back to a stack
+		// Converting it back to a stack — because we need to prevent index access :)
 		std::stack<Card> resultDeck;
 		for (Card card : deckToBeShuffled) {
 			resultDeck.push(card);

@@ -140,14 +140,18 @@
     </Manifest>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="card.cpp" />
-    <ClCompile Include="deck.cpp" />
+    <ClCompile Include="Core\Card.cpp" />
+    <ClCompile Include="Core\Deck.cpp" />
+    <ClCompile Include="Core\GameState.cpp" />
+    <ClCompile Include="Core\Pile.cpp" />
     <ClCompile Include="solitaire-plus-plus.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="card.h" />
-    <ClInclude Include="deck.h" />
-    <ClInclude Include="resource.h" />
+    <ClInclude Include="Core\Card.h" />
+    <ClInclude Include="Core\Deck.h" />
+    <ClInclude Include="Core\GameState.h" />
+    <ClInclude Include="Core\Pile.h" />
+    <ClInclude Include="Resource.h" />
   </ItemGroup>
   <ItemGroup>
     <ResourceCompile Include="solitaire-plus-plus.rc" />

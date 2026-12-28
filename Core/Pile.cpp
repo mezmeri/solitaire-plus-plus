@@ -6,24 +6,20 @@
 
 class Pile {
 private:
-	std::stack<Card> cards_;
+	std::vector<Card> cards_;
 
 public:
-	std::optional<Card> getVisibleCard() {
-		if (!cards_.empty()) {
-			return cards_.top();
-		}
-
-		return std::nullopt;
-	}
-
 	void addCard(const Card& card) {
-		cards_.push(card);
+		cards_.push_back(card);
 	}
 
 	void addCards(const std::vector<Card> cardsToAdd) {
-		for (int i = 0; i < cardsToAdd.size(); i++) {
-			cards_.push(cardsToAdd[i]);
+		cards_.insert(cards_.end(), cardsToAdd.begin(), cardsToAdd.end());
+	}
+
+	void removeTopCard() {
+		if (!cards_.empty()) {
+			cards_.erase(cards_.end() - 1);
 		}
 	}
 };

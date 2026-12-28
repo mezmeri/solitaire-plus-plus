@@ -1,6 +1,5 @@
 #pragma once
-class GameState
+class Board
 {
-
 };
 

@@ -1,4 +1,3 @@
-#include "Pile.h"
 #include "Card.h"
 #include <stack>
 #include <vector>
@@ -17,9 +16,13 @@ public:
 		cards_.insert(cards_.end(), cardsToAdd.begin(), cardsToAdd.end());
 	}
 
-	void removeTopCard() {
+	void moveCardToOtherPile(const Card cardToBeMoved, const Pile pileToMoveTo) {
 		if (!cards_.empty()) {
 			cards_.erase(cards_.end() - 1);
 		}
+	}
+
+	void moveCardsToOtherPile(const std::vector<Card> cardsToBeMoved, const Pile pileToMoveTo) {
+		// Not implemented yet
 	}
 };

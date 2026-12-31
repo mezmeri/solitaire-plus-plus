@@ -9,8 +9,7 @@ namespace card_types {
 	};
 
 	enum Rank {
-		ACE = 0,
-		ONE = 1,
+		ACE = 1,
 		TWO = 2,
 		THREE = 3,
 		FOUR = 4,
@@ -23,5 +22,10 @@ namespace card_types {
 		JACK = 11,
 		QUEEN = 12,
 		KING = 13
+	};
+
+	enum Color {
+		Red,
+		Black
 	};
 }

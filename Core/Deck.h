@@ -1,3 +1,5 @@
+#pragma once
+
 #include "Card.h";
 #include <stack>;
 #include <vector>;
@@ -8,12 +10,18 @@
 /// </summary>
 class Deck {
 private:
-	std::stack<Card> cards;
+	std::stack<Card> cards_;
 
 public:
+	void setDeck(std::vector<Card> cards);
+
+	std::stack<Card> getDeck();
+
 	void add(Card& card);
 
 	Card take();
 
 	Card take(int amount);
+
+	std::stack<Card> shuffleDeck(Deck& deck);
 };

@@ -8,22 +8,33 @@
 /// </summary>
 class Deck {
 private:
-	std::stack<Card> cards;
+	std::stack<Card> cards_;
 
 public:
+	void setDeck(std::vector<Card> cards) {
+		// For now, just allowing to set deck at any point..
+		for (int i = 0; i < cards.size(); i++) {
+			add(cards[i]);
+		}
+	}
+
+	std::stack<Card> getDeck() {
+		return cards_;
+	}
+
 	void add(Card& card) {
-		cards.push(card);
+		cards_.push(card);
 	}
 
 	Card take() {
-		return cards.top();
+		return cards_.top();
 	}
 
 	Card take(int amount) {
 		std::stack<Card> tmpDeck;
 		for (int i = 0; i < amount; i++) {
-			Card tmpCard = cards.top();
-			cards.pop();
+			Card tmpCard = cards_.top();
+			cards_.pop();
 		}
 
 		return tmpDeck.top();
@@ -31,13 +42,13 @@ public:
 
 	// Shuffling cards begins here..
 	std::stack<Card> shuffleDeck(Deck& deck) {
-		int deckSize = deck.cards.size() - 1;
+		int deckSize = deck.cards_.size() - 1;
 		// Converting the stack to a vector to allow index access.
 		std::vector<Card> deckToBeShuffled;
 		for (int i = 0; i < deckSize; i++) {
-			Card currentCard = deck.cards.top();
+			Card currentCard = deck.cards_.top();
 			deckToBeShuffled.push_back(currentCard);
-			deck.cards.pop();
+			deck.cards_.pop();
 		}
 
 		// Doing the actual shuffling here

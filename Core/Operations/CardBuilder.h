@@ -1,6 +1,9 @@
 #pragma once
+#include "../Card.h"
+#include <vector>
+
 namespace card_builder
 {
-	void buildCards();
+	std::vector<Card> generateCards();
 };
 
